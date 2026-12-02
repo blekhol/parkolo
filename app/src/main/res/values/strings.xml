@@ -1,0 +1,4 @@
+<resources>
+    <string name="app_name">parkolo</string>
+    <string name="title_activity_receipt">ReceiptActivity</string>
+</resources>
